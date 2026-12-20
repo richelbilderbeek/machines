@@ -1,6 +1,9 @@
 # machines
 
-On this page you can find the machines I have made. All of these are
+On this page you can find the machines I,
+[Richèl Bilderbeek](https://richelbilderbeek.github.io/richelbilderbeek/),
+have made.
+All of these are
 licensed under the CC-AT-SA license.
 
 ## Finished
