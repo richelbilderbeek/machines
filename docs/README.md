@@ -66,4 +66,4 @@ A clock that beeps at 3:14 pm and shows the time in binary.
 
  * [Arduino TrialShields](https://richelbilderbeek.github.io/ArduinoTrialShields/): Arduino shields with a puzzle that needs to be solved programmatically
  * [JamesBrown](https://richelbilderbeek.github.io/JamesBrown/)
- * [Cmos4073BreakoutBoard](https://richelbilderbeek.github.io/Cmos4073BreakoutBoard/)
+ * [Cmos4073BreakoutBoard](https://richelbilderbeek.github.io/Cmos4073BreakoutBoard/): a breakout board for the CMOS 4073 chip, which has three AND gates
